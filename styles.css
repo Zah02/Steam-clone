@@ -1,0 +1,15 @@
+.color{
+    background-color: #1b2838;
+}
+.logo{
+    margin-left: 340px;
+}
+.top{
+    background-color:#171A21;
+    height: 12%;
+}
+.list{
+    color: white;
+    list-style-type: none;
+    float: left;
+}
